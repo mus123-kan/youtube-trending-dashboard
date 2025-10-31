@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <h1>YouTube Trending Dashboard</h1>
+        <a href="/">Home</a>
+    </nav>
+    <main>
+        <section>
+            <h2>🔥 Top Trending Categories</h2>
+            <img src="/visuals/trending_categories.png" alt="Top Categories">
+            <a href="/download/trending_categories.png" class="download-btn">Download</a>
+        </section>
+        <section>
+            <h2>📈 Views vs Likes</h2>
+            <img src="/visuals/views_vs_likes.png" alt="Views vs Likes">
+            <a href="/download/views_vs_likes.png" class="download-btn">Download</a>
+        </section>
+        <section>
+            <h2>🏷️ Most Common Tags</h2>
+            <img src="/visuals/common_tags.png" alt="Common Tags">
+            <a href="/download/common_tags.png" class="download-btn">Download</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Muskan's Data Lab</p>
+    </footer>
+</body>
+</html>
